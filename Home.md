@@ -1,4 +1,4 @@
-How to Setup A PhyloBot Server:
+# How to Setup A PhyloBot Server
 
 1. Create an account with Amazon Web Services.
 2. 
